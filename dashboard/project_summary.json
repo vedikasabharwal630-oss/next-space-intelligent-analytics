@@ -1,0 +1,23 @@
+{
+    "Project": "RoomSense",
+    "Best Model": "Logistic Regression",
+    "Accuracy": 0.9714,
+    "Macro F1 Score": 0.6066,
+    "Dataset Rows": 10129,
+    "Sensor Features": 16,
+    "Target": "Room_Occupancy_Count",
+    "Prediction Classes": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "Dashboard Features": [
+        "16 Sensor Inputs",
+        "Occupancy Prediction",
+        "Model Confidence",
+        "Environmental Recommendations",
+        "Sensor Range Validation"
+    ],
+    "Interface": "Gradio"
+}
